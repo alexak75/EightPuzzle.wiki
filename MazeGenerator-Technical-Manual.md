@@ -1,1 +1,4 @@
-Welcome to the EightPuzzle wiki!
+**Table of Contents**
+* First
+* Second
+* Third
